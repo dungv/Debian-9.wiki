@@ -5,7 +5,7 @@
 1. Choose the current version and appropriate build for your hardware. Most Intel-based machine uses amd64.
 1. Choose debian-?????-netinst.iso that access the Internet to download packages
 
-### 1. Burn the iso to USB
+### 2. Burn the iso to USB
 
 
 
