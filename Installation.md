@@ -6,7 +6,9 @@
 1. Download debian-?????-netinst.iso. This build needs the Internet to download packages
 
 ### 2. Burn the iso to USB
-Donwload a free software to burn iso to USB. 
+Download a free software to burn iso to USB. 
+[https://sourceforge.net/projects/win32diskimager/](https://sourceforge.net/projects/win32diskimager/)
+
 
 
 
