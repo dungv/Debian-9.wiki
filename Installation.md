@@ -13,9 +13,12 @@ Download a free Iso-To-Usb software to burn the iso to an USB.
 ### 3. Installation
 
 1. Boot from CD/DVD or USB where the iso is available
+1. Follow the following steps
 
 ![](https://www.server-world.info/en/Debian_9/install/img/1.png)
 
+
+![](https://www.server-world.info/en/Debian_9/install/img/2.png)
 
 
 
