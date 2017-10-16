@@ -7,8 +7,10 @@
 
 ### 2. Burn the iso to USB
 Download a free software to burn iso to USB.
-
 [https://sourceforge.net/projects/win32diskimager/](https://sourceforge.net/projects/win32diskimager/)
+
+### 3. Installation
+
 
 
 
